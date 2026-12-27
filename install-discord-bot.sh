@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/moonkaww/moonbot/main"
+REPO_RAW="https://raw.githubusercontent.com/PixelGlimmer/moonbot/main"
 BOT_DIR="/home/moon/discord_bot"
 VENV_DIR="$BOT_DIR/venv"
 SERVICE_NAME="discord-bot"
